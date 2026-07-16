@@ -8,26 +8,6 @@
   --accent: #ffad63;
   --accent-dark: #ff8f4d;
   --success: #7ce0b8;
-  --nav-bg: rgba(21, 40, 80, 0.92);
-  --nav-border: rgba(255, 255, 255, 0.16);
-  --nav-text: #f4f7ff;
-  --button-text: #fff;
-}
-
-body.light-theme {
-  --bg-start: #f8fafc;
-  --bg-end: #e6edf9;
-  --card: rgba(255, 255, 255, 0.96);
-  --card-border: rgba(148, 163, 184, 0.24);
-  --text: #1f2937;
-  --text-muted: #475569;
-  --accent: #3b82f6;
-  --accent-dark: #2563eb;
-  --success: #10b981;
-  --nav-bg: rgba(255, 255, 255, 0.98);
-  --nav-border: rgba(148, 163, 184, 0.2);
-  --nav-text: #0f172a;
-  --button-text: #fff;
 }
 
 @keyframes cardRise {
@@ -78,11 +58,10 @@ body {
   margin: 0 auto 1.6rem;
   padding: 0.9rem 1rem;
   border-radius: 24px;
-  background: linear-gradient(135deg, rgba(12, 29, 72, 0.95), rgba(27, 52, 99, 0.90));
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(14px);
   box-shadow: 0 18px 50px rgba(6, 12, 34, 0.16);
-  color: var(--nav-text);
 }
 
 .nav-inner {
@@ -105,32 +84,15 @@ body {
 }
 
 .nav-links a {
-  color: var(--nav-text);
-  opacity: 0.88;
+  color: rgba(244, 247, 255, 0.86);
   text-decoration: none;
   font-size: 0.95rem;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition: color 0.2s ease, transform 0.2s ease;
 }
 
 .nav-links a:hover {
-  opacity: 1;
+  color: #fff;
   transform: translateY(-1px);
-}
-
-.theme-toggle {
-  border: none;
-  border-radius: 999px;
-  padding: 0.8rem 1rem;
-  background: linear-gradient(135deg, var(--accent), var(--accent-dark));
-  color: var(--button-text);
-  cursor: pointer;
-  font-weight: 600;
-  transition: transform 0.2s ease, box-shadow 0.2s ease, opacity 0.2s ease;
-}
-
-.theme-toggle:hover {
-  transform: translateY(-1px);
-  box-shadow: 0 12px 20px rgba(255, 173, 99, 0.18);
 }
 
 .todo-card {
