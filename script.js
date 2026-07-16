@@ -1,6 +1,7 @@
 const todoForm = document.getElementById("todo-form");
 const todoInput = document.getElementById("todo-input");
 const todoList = document.getElementById("todo-list");
+const themeToggle = document.getElementById("theme-toggle");
 
 todoForm.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -9,6 +10,14 @@ todoForm.addEventListener("submit", (event) => {
   addTodoItem(value);
   todoInput.value = "";
 });
+
+if (themeToggle) {
+  const root = document.body;
+  themeToggle.addEventListener("click", () => {
+    const isLight = root.classList.toggle("light-theme");
+    themeToggle.textContent = isLight ? "Dark Theme" : "Light Theme";
+  });
+}
 
 function addTodoItem(text) {
   const item = document.createElement("li");
