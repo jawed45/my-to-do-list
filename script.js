@@ -43,15 +43,10 @@ function addTodoItem(text) {
   deleteButton.className = "delete";
   deleteButton.textContent = "Remove";
   deleteButton.addEventListener("click", () => {
-    item.classList.add("removed");
-    item.addEventListener("transitionend", () => item.remove(), { once: true });
+    item.remove();
   });
 
   actions.append(checkButton, deleteButton);
   item.append(label, actions);
   todoList.appendChild(item);
-
-  requestAnimationFrame(() => {
-    item.classList.add("visible");
-  });
 }

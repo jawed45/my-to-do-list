@@ -30,28 +30,6 @@ body.light-theme {
   --button-text: #fff;
 }
 
-@keyframes cardRise {
-  from {
-    opacity: 0;
-    transform: translateY(22px) scale(0.98);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@keyframes itemFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 * {
   box-sizing: border-box;
 }
@@ -140,7 +118,6 @@ body {
   padding: 2rem;
   backdrop-filter: blur(18px);
   box-shadow: 0 25px 70px rgba(6, 12, 34, 0.28);
-  animation: cardRise 0.7s ease-out both;
 }
 
 .card-header h1 {
@@ -211,25 +188,6 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(255, 255, 255, 0.08);
   position: relative;
-  opacity: 0;
-  transform: translateY(12px);
-  transition: opacity 0.28s ease, transform 0.28s ease, box-shadow 0.2s ease;
-}
-
-.todo-item.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
-.todo-item.removed {
-  opacity: 0;
-  transform: translateX(18px) scale(0.98);
-  height: 0;
-  padding-top: 0;
-  padding-bottom: 0;
-  margin: 0;
-  border-color: transparent;
-  overflow: hidden;
 }
 
 .todo-item::before {
@@ -241,10 +199,6 @@ body {
   width: 6px;
   border-radius: 20px 0 0 20px;
   background: linear-gradient(180deg, #7ce0b8, #ffad63);
-}
-
-.todo-item.completed {
-  background: rgba(124, 224, 184, 0.12);
 }
 
 .todo-item.completed .text {
@@ -268,7 +222,7 @@ body {
   padding: 0.65rem 0.85rem;
   font-size: 0.95rem;
   cursor: pointer;
-  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+  transition: background 0.2s ease, transform 0.2s ease;
 }
 
 .todo-actions button.check {
